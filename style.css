@@ -16,14 +16,14 @@ body {
   min-height: 600px;
 
   background:
-    linear-gradient(rgba(214, 11, 167, 0.3), rgba(0, 0, 0, 0.3)),
+    linear-gradient(rgba(5, 100, 76, 0.3), rgba(0, 0, 0, 0.3)),
     url("wedding.jpg");
 
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 
-  color: green;
+  color: white;
 }
 .navbar {
   width: 100%;
@@ -33,9 +33,12 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 30px;
-  border: 2px solid;
 }
 
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
 .nav-links {
   list-style: none;
   display: flex;
@@ -46,4 +49,44 @@ body {
   text-decoration: none;
   color: rgb(10, 88, 222);
   font-size: 1.5rem;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* clamp(45px, 7vw, 85px) beduetet
+45px: Schrift wird niemals kleiner als 45px
+7vw: Schrift passt sich der Bildschirmbreite an
+85px: Schrift wird niemals größer als 85px
+*/
+h1 {
+  font-size: clamp(45px, 7vw, 85px);
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.date {
+  font-size: 23px;
+  margin-bottom: 35px;
+}
+
+.hero-button {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 14px 35px;
+}
+
+.hero-button:hover {
+  background-color: white;
+  color: #333;
 }
