@@ -87,6 +87,6 @@ h1 {
 }
 
 .hero-button:hover {
-  background-color: white;
+  background-color: red;
   color: #333;
 }
